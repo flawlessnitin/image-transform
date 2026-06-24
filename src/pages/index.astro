@@ -1,0 +1,26 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { ImageTransform } from '../components/ImageTransform';
+---
+
+<Layout
+  title="Image Transform — Convert, Crop & Compress Images Online"
+  description="Free online image tool. Convert between PNG, JPG, WebP formats. Crop with freestyle or shape presets. Compress and resize images. 100% private — runs in your browser."
+>
+  <main class="app-container">
+    <header class="hero">
+      <div class="hero-badge">
+        <span class="dot"></span>
+        100% Client-Side • No Upload Required
+      </div>
+      <h1><span class="gradient-text">Image Transform</span></h1>
+      <p>Convert formats, crop with precision, and compress images — all in your browser. Your files never leave your device.</p>
+    </header>
+
+    <ImageTransform client:load />
+
+    <footer class="footer">
+      <p>Built with Astro & Canvas API • All processing happens in your browser</p>
+    </footer>
+  </main>
+</Layout>
